@@ -1,0 +1,36 @@
+{
+    "name": "smartcitystack/plugin-warnings-nina",
+    "description": "NINA regional warning source for SmartCityStack.",
+    "type": "library",
+    "keywords": ["smartcitystack", "warnings", "nina", "laravel"],
+    "homepage": "https://github.com/SmartCityStack/plugin-warnings-nina",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "TaskForce Space",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/SmartCityStack/plugin-warnings-nina/issues",
+        "source": "https://github.com/SmartCityStack/plugin-warnings-nina"
+    },
+    "require": {
+        "php": "^8.5",
+        "illuminate/http": "^13.0",
+        "illuminate/support": "^13.0",
+        "nesbot/carbon": "^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "SmartCityStack\\WarningsNina\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "SmartCityStack\\WarningsNina\\NinaServiceProvider"
+            ]
+        }
+    }
+}
